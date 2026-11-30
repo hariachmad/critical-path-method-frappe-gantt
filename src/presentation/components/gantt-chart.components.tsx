@@ -11,8 +11,8 @@ interface Props {
 
 const BAR_HEIGHT = 30;
 const PADDING = 18;
-const ROW_HEIGHT = BAR_HEIGHT + PADDING; // 48
-const HEADER_HEIGHT = 85;                // sama dengan y awal baris di DOM
+const ROW_HEIGHT = BAR_HEIGHT + PADDING; 
+const HEADER_HEIGHT = 85;                
 const LEFT_WIDTH = 160;
 
 export default function GanttComp({ tasks, extraRows = 20 }: Props) {
